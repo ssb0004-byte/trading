@@ -1,47 +1,47 @@
 date,symbol,last_price_at_open,avg_vol_14d,atr_14d,rvol_first_candle,or_high,or_low,or_range,or_range_pct_of_price,first_candle_close_color,direction_bias,status,entry_time_et,entry_price,stop_price,stop_style,target_price,target_r_multiple,shares,risk_dollars,risk_pct_equity,exit_time_et,exit_price,realized_pnl,r_multiple_realized,reason_pass_fail,notes
-2026-11-30,MRK,138.1000,9271846.07,4.031429,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
-2026-11-30,TTWO,229.0000,6484003.57,14.982371,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
-2026-11-30,SLS,14.1800,20387404.93,2.702421,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
+2026-11-30,MRK,138.1000,9271846.07,4.031429,0.8594,141.2000,139.3200,1.8800,1.3382,green,long,watching,,,,,,,,,,,,,,WATCHING - long bias from green opening candle,RVOL_BELOW_THRESHOLD
+2026-11-30,TTWO,229.0000,6484003.57,14.982371,1.3489,231.2900,227.1100,4.1800,1.8373,red,short,watching,,,,,,,,,,,,,,WATCHING - short bias from red opening candle,RANGE_OVERSIZED(1.84%>1.5%) - halve size if triggers
+2026-11-30,SLS,14.1800,20387404.93,2.702421,1.1045,14.4900,14.0000,0.4900,3.4483,red,short,watching,,,,,,,,,,,,,,WATCHING - short bias from red opening candle,RANGE_OVERSIZED(3.45%>1.5%) - halve size if triggers
 2026-11-30,GAIN,14.1500,168398.00,0.371686,,,,,,,,skipped,,,,,,,,,,,,,,"FAIL - avgvol14<1000000,atr14<0.5","watchlist symbol failed universe filter, not watched today"
-2026-11-30,MSFT,492.9000,26839878.71,16.894286,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
-2026-11-30,NVDA,147.1800,436629790.29,15.352857,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
-2026-11-30,GOOGL,279.4600,35851726.71,11.742521,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
-2026-11-30,CMPS,9.8401,3450270.57,0.680850,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
-2026-11-30,ABT,108.0200,7435700.29,2.719121,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
-2026-11-30,RBLX,58.6500,9480852.29,3.554186,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
+2026-11-30,MSFT,492.9000,26839878.71,16.894286,1.8757,495.1000,492.4000,2.7000,0.5481,red,short,watching,,,,,,,,,,,,,,WATCHING - short bias from red opening candle,awaiting breakout confirmation
+2026-11-30,NVDA,147.1800,436629790.29,15.352857,1.2400,150.3408,146.8800,3.4608,2.3285,green,long,watching,,,,,,,,,,,,,,WATCHING - long bias from green opening candle,RANGE_OVERSIZED(2.33%>1.5%) - halve size if triggers
+2026-11-30,GOOGL,279.4600,35851726.71,11.742521,2.9911,282.4000,278.2800,4.1200,1.4617,green,long,watching,,,,,,,,,,,,,,WATCHING - long bias from green opening candle,awaiting breakout confirmation
+2026-11-30,CMPS,9.8401,3450270.57,0.680850,2.6306,9.9000,9.6000,0.3000,3.1104,red,short,watching,,,,,,,,,,,,,,WATCHING - short bias from red opening candle,RANGE_OVERSIZED(3.11%>1.5%) - halve size if triggers
+2026-11-30,ABT,108.0200,7435700.29,2.719121,0.5699,107.7250,106.7200,1.0050,0.9349,red,short,watching,,,,,,,,,,,,,,WATCHING - short bias from red opening candle,RVOL_BELOW_THRESHOLD
+2026-11-30,RBLX,58.6500,9480852.29,3.554186,0.9715,58.9300,57.7600,1.1700,2.0225,red,short,watching,,,,,,,,,,,,,,WATCHING - short bias from red opening candle,RVOL_BELOW_THRESHOLD; RANGE_OVERSIZED(2.02%>1.5%) - halve size if triggers
 2026-11-30,LCID,2.5901,14049017.07,0.317857,,,,,,,,skipped,,,,,,,,,,,,,,"FAIL - price<5.0,atr14<0.5","watchlist symbol failed universe filter, not watched today"
-2026-11-30,RIVN,12.1901,27579480.86,0.668271,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
+2026-11-30,RIVN,12.1901,27579480.86,0.668271,1.1599,12.2200,12.0700,0.1500,1.2315,green,long,watching,,,,,,,,,,,,,,WATCHING - long bias from green opening candle,awaiting breakout confirmation
 2026-11-30,REGN,996.0200,869567.14,29.678571,,,,,,,,skipped,,,,,,,,,,,,,,FAIL - avgvol14<1000000,"watchlist symbol failed universe filter, not watched today"
-2026-11-30,LLY,1391.6000,2830802.43,38.406779,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
-2026-11-30,VOO,671.7700,10937362.50,15.609636,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
-2026-11-30,WY,20.8000,6649778.57,0.520450,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
+2026-11-30,LLY,1391.6000,2830802.43,38.406779,0.5279,1414.1400,1400.9400,13.2000,0.9422,red,short,watching,,,,,,,,,,,,,,WATCHING - short bias from red opening candle,RVOL_BELOW_THRESHOLD
+2026-11-30,VOO,671.7700,10937362.50,15.609636,1.4511,674.2300,671.9900,2.2400,0.3329,green,long,watching,,,,,,,,,,,,,,WATCHING - long bias from green opening candle,awaiting breakout confirmation
+2026-11-30,WY,20.8000,6649778.57,0.520450,4.2262,20.8374,20.2000,0.6374,3.1062,red,short,watching,,,,,,,,,,,,,,WATCHING - short bias from red opening candle,RANGE_OVERSIZED(3.11%>1.5%) - halve size if triggers
 2026-11-30,WFG,70.1300,139126.79,1.941786,,,,,,,,skipped,,,,,,,,,,,,,,FAIL - avgvol14<1000000,"watchlist symbol failed universe filter, not watched today"
-2026-11-30,RKT,15.2100,31032666.29,0.616843,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
+2026-11-30,RKT,15.2100,31032666.29,0.616843,0.3474,15.1500,14.9501,0.1999,1.3318,red,short,watching,,,,,,,,,,,,,,WATCHING - short bias from red opening candle,RVOL_BELOW_THRESHOLD
 2026-11-30,AMC,3.1594,21127545.14,0.241071,,,,,,,,skipped,,,,,,,,,,,,,,"FAIL - price<5.0,atr14<0.5","watchlist symbol failed universe filter, not watched today"
 2026-11-30,NOK,7.7308,62224097.93,0.421779,,,,,,,,skipped,,,,,,,,,,,,,,FAIL - atr14<0.5,"watchlist symbol failed universe filter, not watched today"
 2026-11-30,NIO,2.8500,52273750.57,0.165429,,,,,,,,skipped,,,,,,,,,,,,,,"FAIL - price<5.0,atr14<0.5","watchlist symbol failed universe filter, not watched today"
-2026-11-30,BB,9.1100,11034427.93,0.593164,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
-2026-11-30,GME,26.2329,7034147.57,0.979986,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
+2026-11-30,BB,9.1100,11034427.93,0.593164,0.6514,9.1600,9.0104,0.1496,1.6476,green,long,watching,,,,,,,,,,,,,,WATCHING - long bias from green opening candle,RVOL_BELOW_THRESHOLD; RANGE_OVERSIZED(1.65%>1.5%) - halve size if triggers
+2026-11-30,GME,26.2329,7034147.57,0.979986,0.8856,26.2600,26.0700,0.1900,0.7285,red,short,watching,,,,,,,,,,,,,,WATCHING - short bias from red opening candle,RVOL_BELOW_THRESHOLD
 2026-11-30,DRIV,26.8600,26146.57,1.096629,,,,,,,,skipped,,,,,,,,,,,,,,FAIL - avgvol14<1000000,"watchlist symbol failed universe filter, not watched today"
 2026-11-30,BLNK,0.2967,1984574.21,0.038254,,,,,,,,skipped,,,,,,,,,,,,,,"FAIL - price<5.0,atr14<0.5","watchlist symbol failed universe filter, not watched today"
-2026-11-30,FCEL,8.2100,4724513.86,0.954429,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
-2026-11-30,STX,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+7.44% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
-2026-11-30,WDC,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+6.69% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
-2026-11-30,WSM,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (-5.10% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
-2026-11-30,COHR,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+4.82% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
-2026-11-30,MU,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+4.34% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
-2026-11-30,LITE,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+4.20% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
-2026-11-30,CTAS,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (-4.19% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
-2026-11-30,TER,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+3.84% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
-2026-11-30,ONTO,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+3.69% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
-2026-11-30,MTSI,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+3.56% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
-2026-11-30,CIEN,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+3.54% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
-2026-11-30,ALAB,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+3.53% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
-2026-11-30,LRCX,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+3.32% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
-2026-11-30,TSM,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+3.30% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
-2026-11-30,CLS,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+3.18% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
-2026-11-30,VRT,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+3.00% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
-2026-11-30,DELL,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+2.88% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
-2026-11-30,MPC,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+2.83% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
-2026-11-30,RMD,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (-2.80% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
-2026-11-30,ARM,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+2.66% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
+2026-11-30,FCEL,8.2100,4724513.86,0.954429,1.7432,8.3000,7.9900,0.3100,3.7364,green,long,watching,,,,,,,,,,,,,,WATCHING - long bias from green opening candle,RANGE_OVERSIZED(3.74%>1.5%) - halve size if triggers
+2026-11-30,STX,547.5900,4290988.61,51.286488,1.4537,553.9000,537.0000,16.9000,3.0712,green,long,watching,,,,,,,,,,,,,,WATCHING - long bias from green opening candle,RANGE_OVERSIZED(3.07%>1.5%) - halve size if triggers
+2026-11-30,WDC,311.6400,6940518.87,27.396144,2.4458,318.0400,308.0000,10.0400,3.1850,green,long,watching,,,,,,,,,,,,,,WATCHING - long bias from green opening candle,RANGE_OVERSIZED(3.18%>1.5%) - halve size if triggers
+2026-11-30,WSM,202.0000,1453006.27,10.610763,0.1908,214.3050,212.0200,2.2850,1.0744,green,long,watching,,,,,,,,,,,,,,WATCHING - long bias from green opening candle,RVOL_BELOW_THRESHOLD
+2026-11-30,COHR,234.5800,10192792.43,25.647120,1.8374,243.1500,230.5100,12.6400,5.2098,green,long,watching,,,,,,,,,,,,,,WATCHING - long bias from green opening candle,RANGE_OVERSIZED(5.21%>1.5%) - halve size if triggers
+2026-11-30,MU,675.0000,36348147.36,67.668153,2.9659,688.3000,669.8400,18.4600,2.6909,green,long,watching,,,,,,,,,,,,,,WATCHING - long bias from green opening candle,RANGE_OVERSIZED(2.69%>1.5%) - halve size if triggers
+2026-11-30,LITE,536.2500,4829526.25,68.188418,1.9121,554.8000,530.1800,24.6200,4.4501,green,long,watching,,,,,,,,,,,,,,WATCHING - long bias from green opening candle,RANGE_OVERSIZED(4.45%>1.5%) - halve size if triggers
+2026-11-30,CTAS,219.0000,1748588.34,5.009005,1.4759,228.7200,227.4400,1.2800,0.5618,green,long,watching,,,,,,,,,,,,,,WATCHING - long bias from green opening candle,awaiting breakout confirmation
+2026-11-30,TER,231.5300,3638681.99,22.618459,1.2602,232.8700,228.4200,4.4500,1.9203,green,long,watching,,,,,,,,,,,,,,WATCHING - long bias from green opening candle,RANGE_OVERSIZED(1.92%>1.5%) - halve size if triggers
+2026-11-30,ONTO,185.0000,1152676.06,18.435341,0.3084,186.1400,183.4950,2.6450,1.4374,green,long,watching,,,,,,,,,,,,,,WATCHING - long bias from green opening candle,RVOL_BELOW_THRESHOLD
+2026-11-30,MTSI,217.0000,1702102.40,21.693160,0.8451,221.0000,213.7250,7.2750,3.3151,green,long,watching,,,,,,,,,,,,,,WATCHING - long bias from green opening candle,RVOL_BELOW_THRESHOLD; RANGE_OVERSIZED(3.32%>1.5%) - halve size if triggers
+2026-11-30,CIEN,265.6600,2811544.20,26.162437,0.9876,276.8431,265.0900,11.7531,4.2538,green,long,watching,,,,,,,,,,,,,,WATCHING - long bias from green opening candle,RVOL_BELOW_THRESHOLD; RANGE_OVERSIZED(4.25%>1.5%) - halve size if triggers
+2026-11-30,ALAB,214.1490,5379177.85,25.812292,1.1607,218.1200,211.7100,6.4100,2.9539,green,long,watching,,,,,,,,,,,,,,WATCHING - long bias from green opening candle,RANGE_OVERSIZED(2.95%>1.5%) - halve size if triggers
+2026-11-30,LRCX,199.0900,13382542.01,17.690742,1.5737,198.1600,195.3600,2.8000,1.4233,red,short,watching,,,,,,,,,,,,,,WATCHING - short bias from red opening candle,awaiting breakout confirmation
+2026-11-30,TSM,364.9900,18783211.44,22.260567,1.3396,368.1300,362.8000,5.3300,1.4511,green,long,watching,,,,,,,,,,,,,,WATCHING - long bias from green opening candle,awaiting breakout confirmation
+2026-11-30,CLS,209.6999,3612355.50,23.655437,0.8557,213.7300,205.8800,7.8500,3.6729,green,long,watching,,,,,,,,,,,,,,WATCHING - long bias from green opening candle,RVOL_BELOW_THRESHOLD; RANGE_OVERSIZED(3.67%>1.5%) - halve size if triggers
+2026-11-30,VRT,184.0700,6885193.19,17.090782,0.5367,186.7300,183.7900,2.9400,1.5797,green,long,watching,,,,,,,,,,,,,,WATCHING - long bias from green opening candle,RVOL_BELOW_THRESHOLD; RANGE_OVERSIZED(1.58%>1.5%) - halve size if triggers
+2026-11-30,DELL,326.1000,11259588.23,36.790708,1.7734,331.2400,325.0000,6.2400,1.8867,green,long,watching,,,,,,,,,,,,,,WATCHING - long bias from green opening candle,RANGE_OVERSIZED(1.89%>1.5%) - halve size if triggers
+2026-11-30,MPC,369.9900,2314271.21,17.617805,0.5454,369.5800,362.6150,6.9650,1.8884,green,long,watching,,,,,,,,,,,,,,WATCHING - long bias from green opening candle,RVOL_BELOW_THRESHOLD; RANGE_OVERSIZED(1.89%>1.5%) - halve size if triggers
+2026-11-30,RMD,236.1099,1116613.56,7.225447,0.8146,242.2050,239.2475,2.9575,1.2358,red,short,watching,,,,,,,,,,,,,,WATCHING - short bias from red opening candle,RVOL_BELOW_THRESHOLD
+2026-11-30,ARM,176.1075,5877252.93,17.123805,1.5278,177.2700,175.2000,2.0700,1.1709,green,long,watching,,,,,,,,,,,,,,WATCHING - long bias from green opening candle,awaiting breakout confirmation
