@@ -1,0 +1,47 @@
+date,symbol,last_price_at_open,avg_vol_14d,atr_14d,rvol_first_candle,or_high,or_low,or_range,or_range_pct_of_price,first_candle_close_color,direction_bias,status,entry_time_et,entry_price,stop_price,stop_style,target_price,target_r_multiple,shares,risk_dollars,risk_pct_equity,exit_time_et,exit_price,realized_pnl,r_multiple_realized,reason_pass_fail,notes
+2026-12-01,MRK,142.1600,10782095.00,4.159286,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
+2026-12-01,TTWO,236.5000,6447893.00,15.024514,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
+2026-12-01,SLS,14.7838,20641652.43,2.700536,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
+2026-12-01,GAIN,14.0000,167318.64,0.368414,,,,,,,,skipped,,,,,,,,,,,,,,"FAIL - avgvol14<1000000,atr14<0.5","watchlist symbol failed universe filter, not watched today"
+2026-12-01,MSFT,484.8000,27907517.00,16.354286,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
+2026-12-01,NVDA,157.5848,423782567.21,14.652286,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
+2026-12-01,GOOGL,294.6280,38279518.29,12.420379,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
+2026-12-01,CMPS,9.8700,3422367.21,0.672236,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
+2026-12-01,ABT,105.5100,7531011.57,2.716979,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
+2026-12-01,RBLX,56.8500,9255911.43,3.507400,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
+2026-12-01,LCID,2.7700,13561265.79,0.306786,,,,,,,,skipped,,,,,,,,,,,,,,"FAIL - price<5.0,atr14<0.5","watchlist symbol failed universe filter, not watched today"
+2026-12-01,RIVN,12.2902,28854441.36,0.655771,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
+2026-12-01,REGN,974.1100,880242.79,29.849643,,,,,,,,skipped,,,,,,,,,,,,,,FAIL - avgvol14<1000000,"watchlist symbol failed universe filter, not watched today"
+2026-12-01,LLY,1387.9000,2897320.07,36.276779,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
+2026-12-01,VOO,676.4800,11088524.43,14.760707,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
+2026-12-01,WY,20.9000,10593494.86,0.562236,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
+2026-12-01,WFG,69.7400,141392.86,1.933214,,,,,,,,skipped,,,,,,,,,,,,,,FAIL - avgvol14<1000000,"watchlist symbol failed universe filter, not watched today"
+2026-12-01,RKT,14.3500,31239763.71,0.625057,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
+2026-12-01,AMC,3.0700,20443518.29,0.229643,,,,,,,,skipped,,,,,,,,,,,,,,"FAIL - price<5.0,atr14<0.5","watchlist symbol failed universe filter, not watched today"
+2026-12-01,NOK,8.0522,62753560.79,0.406779,,,,,,,,skipped,,,,,,,,,,,,,,FAIL - atr14<0.5,"watchlist symbol failed universe filter, not watched today"
+2026-12-01,NIO,2.7500,54489678.43,0.166143,,,,,,,,skipped,,,,,,,,,,,,,,"FAIL - price<5.0,atr14<0.5","watchlist symbol failed universe filter, not watched today"
+2026-12-01,BB,9.6000,11026405.64,0.591379,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
+2026-12-01,GME,25.4700,7044507.21,0.960000,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
+2026-12-01,DRIV,27.2750,26361.36,1.054486,,,,,,,,skipped,,,,,,,,,,,,,,FAIL - avgvol14<1000000,"watchlist symbol failed universe filter, not watched today"
+2026-12-01,BLNK,0.2499,2448324.93,0.039839,,,,,,,,skipped,,,,,,,,,,,,,,"FAIL - price<5.0,atr14<0.5","watchlist symbol failed universe filter, not watched today"
+2026-12-01,FCEL,8.8400,4817609.07,0.904429,,,,,,,,pending,,,,,,,,,,,,,,PASS - watchlist universe filters (price/avgvol14/atr14),awaiting 09:30-09:35 ET opening range candle
+2026-12-01,BE,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+7.47% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
+2026-12-01,MTSI,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+5.56% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
+2026-12-01,LITE,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+4.07% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
+2026-12-01,COHR,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+3.62% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
+2026-12-01,ALAB,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+3.48% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
+2026-12-01,ONTO,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+3.45% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
+2026-12-01,CIEN,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+3.38% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
+2026-12-01,AEM,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+3.34% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
+2026-12-01,TER,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+3.32% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
+2026-12-01,NET,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (-3.27% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
+2026-12-01,FN,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+3.24% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
+2026-12-01,LRCX,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+3.14% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
+2026-12-01,ZS,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (-3.05% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
+2026-12-01,STX,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+3.03% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
+2026-12-01,AMAT,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+2.97% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
+2026-12-01,AMD,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+2.94% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
+2026-12-01,WDC,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+2.91% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
+2026-12-01,PANW,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (-2.84% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
+2026-12-01,VRT,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+2.81% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
+2026-12-01,MKSI,,,,,,,,,,,pending,,,,,,,,,,,,,,PASS - market scan top mover (+2.80% pre-open),"from market-wide scan, not on fixed watchlist; price/avgvol/atr to be captured at Phase 2"
