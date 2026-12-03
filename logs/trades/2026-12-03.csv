@@ -21,7 +21,7 @@ date,symbol,last_price_at_open,avg_vol_14d,atr_14d,rvol_first_candle,or_high,or_
 2026-12-03,NOK,7.9800,61812637.50,0.400350,,,,,,,,skipped,,,,,,,,,,,,,,FAIL - atr14<0.5,"watchlist symbol failed universe filter, not watched today"
 2026-12-03,NIO,2.5200,59708441.93,0.185786,,,,,,,,skipped,,,,,,,,,,,,,,"FAIL - price<5.0,atr14<0.5","watchlist symbol failed universe filter, not watched today"
 2026-12-03,BB,10.6300,11423197.07,0.602300,4.7887,11.4700,10.9500,0.5200,4.8918,red,short,triggered_no_capital,09:35,10.9150,11.4700,full_range,10.0825,1.5,0,0,0,,,,,TRIGGERED - short body close 10.9150 < OR low 10.9500,"halved size (RANGE_OVERSIZED) - NO CAPITAL - signal only, not executed"
-2026-12-03,GME,25.6900,7111354.93,0.966429,1.3107,25.2625,24.9300,0.3325,1.2943,red,short,watching,,,,,,,,,,,,,,WATCHING - short bias from red opening candle,awaiting breakout confirmation
+2026-12-03,GME,25.6900,7111354.93,0.966429,1.3107,25.2625,24.9300,0.3325,1.2943,red,short,watching,,,,,,,,,,,,,,WATCHING - short bias from red opening candle,"awaiting breakout confirmation; BIAS_INVALIDATED (closed beyond opposite OR level, may still round-trip)"
 2026-12-03,DRIV,27.4138,27897.71,1.023700,,,,,,,,skipped,,,,,,,,,,,,,,FAIL - avgvol14<1000000,"watchlist symbol failed universe filter, not watched today"
 2026-12-03,BLNK,0.2478,2697974.79,0.037204,,,,,,,,skipped,,,,,,,,,,,,,,"FAIL - price<5.0,atr14<0.5","watchlist symbol failed universe filter, not watched today"
 2026-12-03,FCEL,11.0000,5795815.00,1.030143,2.9762,11.0789,10.8300,0.2489,2.2627,green,long,triggered_no_capital,09:35,11.1050,10.8300,full_range,11.5175,1.5,0,0,0,,,,,TRIGGERED - long body close 11.1050 > OR high 11.0789,"halved size (RANGE_OVERSIZED) - NO CAPITAL - signal only, not executed"
