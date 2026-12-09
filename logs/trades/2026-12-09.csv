@@ -1,0 +1,47 @@
+date,symbol,last_price_at_open,avg_vol_14d,atr_14d,rvol_first_candle,or_high,or_low,or_range,or_range_pct_of_price,first_candle_close_color,direction_bias,status,entry_time_et,entry_price,stop_price,stop_style,target_price,target_r_multiple,shares,risk_dollars,risk_pct_equity,exit_time_et,exit_price,realized_pnl,r_multiple_realized,reason_pass_fail,notes
+2026-12-09,MRK,143.8500,12644594.36,4.392500,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,awaiting opening range candle
+2026-12-09,TTWO,237.2400,5481709.36,12.085843,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,awaiting opening range candle
+2026-12-09,SLS,16.7000,13748397.64,1.836686,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,awaiting opening range candle
+2026-12-09,GAIN,13.3900,152646.21,0.334379,,,,,,,,skipped,,,,,,,,,,,,,,"FAIL - avgvol14<1000000,atr14<0.5","watchlist symbol failed universe filter, not watched today"
+2026-12-09,MSFT,476.8800,27630912.71,16.128571,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,awaiting opening range candle
+2026-12-09,NVDA,129.8600,351696124.00,13.052293,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,awaiting opening range candle
+2026-12-09,GOOGL,284.5500,38624473.79,11.696993,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,awaiting opening range candle
+2026-12-09,CMPS,8.9500,3333970.57,0.660029,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,awaiting opening range candle
+2026-12-09,ABT,107.6700,7198047.43,2.934121,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,awaiting opening range candle
+2026-12-09,RBLX,68.4300,11448796.93,3.943600,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,awaiting opening range candle
+2026-12-09,LCID,2.3200,10863075.57,0.242857,,,,,,,,skipped,,,,,,,,,,,,,,"FAIL - price<5.0,atr14<0.5","watchlist symbol failed universe filter, not watched today"
+2026-12-09,RIVN,11.8400,28267919.57,0.625536,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,awaiting opening range candle
+2026-12-09,REGN,1060.4800,895726.43,27.706479,,,,,,,,skipped,,,,,,,,,,,,,,FAIL - avgvol14<1000000,"watchlist symbol failed universe filter, not watched today"
+2026-12-09,LLY,1424.1000,3132026.79,38.812271,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,awaiting opening range candle
+2026-12-09,VOO,665.8800,12965500.07,13.353871,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,awaiting opening range candle
+2026-12-09,WY,20.1200,11368863.79,0.539014,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,awaiting opening range candle
+2026-12-09,WFG,67.0900,155866.50,1.991429,,,,,,,,skipped,,,,,,,,,,,,,,FAIL - avgvol14<1000000,"watchlist symbol failed universe filter, not watched today"
+2026-12-09,RKT,15.2600,60936079.36,0.672057,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,awaiting opening range candle
+2026-12-09,AMC,3.2900,20672268.07,0.222143,,,,,,,,skipped,,,,,,,,,,,,,,"FAIL - price<5.0,atr14<0.5","watchlist symbol failed universe filter, not watched today"
+2026-12-09,NOK,7.8400,59678062.36,0.394307,,,,,,,,skipped,,,,,,,,,,,,,,FAIL - atr14<0.5,"watchlist symbol failed universe filter, not watched today"
+2026-12-09,NIO,2.3200,56465941.71,0.165786,,,,,,,,skipped,,,,,,,,,,,,,,"FAIL - price<5.0,atr14<0.5","watchlist symbol failed universe filter, not watched today"
+2026-12-09,BB,11.1200,12980473.21,0.645995,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,awaiting opening range candle
+2026-12-09,GME,25.4100,7180461.71,0.963479,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,awaiting opening range candle
+2026-12-09,DRIV,26.1350,28514.21,0.985364,,,,,,,,skipped,,,,,,,,,,,,,,FAIL - avgvol14<1000000,"watchlist symbol failed universe filter, not watched today"
+2026-12-09,BLNK,0.2213,3086408.93,0.036452,,,,,,,,skipped,,,,,,,,,,,,,,"FAIL - price<5.0,atr14<0.5","watchlist symbol failed universe filter, not watched today"
+2026-12-09,FCEL,8.8600,6487678.00,1.037007,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,awaiting opening range candle
+2026-12-09,MOD,204.5700,2912094.64,15.210793,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,"market scan candidate, awaiting opening range candle"
+2026-12-09,SNPS,419.8100,1780951.50,20.027136,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,"market scan candidate, awaiting opening range candle"
+2026-12-09,NET,376.0000,4376063.36,25.032907,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,"market scan candidate, awaiting opening range candle"
+2026-12-09,CRWD,257.2300,15808259.00,18.629979,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,"market scan candidate, awaiting opening range candle"
+2026-12-09,ZS,287.3600,4967909.50,21.479250,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,"market scan candidate, awaiting opening range candle"
+2026-12-09,AEM,179.8900,2706356.14,7.917393,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,"market scan candidate, awaiting opening range candle"
+2026-12-09,HUBS,189.1900,1201714.36,12.166393,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,"market scan candidate, awaiting opening range candle"
+2026-12-09,OKTA,223.4700,4647140.07,19.452007,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,"market scan candidate, awaiting opening range candle"
+2026-12-09,IQV,266.0600,1424979.21,9.311643,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,"market scan candidate, awaiting opening range candle"
+2026-12-09,FTNT,184.5550,6412619.07,10.071957,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,"market scan candidate, awaiting opening range candle"
+2026-12-09,COHR,230.5000,9034942.43,25.497143,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,"market scan candidate, awaiting opening range candle"
+2026-12-09,MDB,268.5800,2336404.21,20.518786,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,"market scan candidate, awaiting opening range candle"
+2026-12-09,STX,513.7900,4125102.71,48.836700,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,"market scan candidate, awaiting opening range candle"
+2026-12-09,XPO,199.2900,1143869.57,8.231786,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,"market scan candidate, awaiting opening range candle"
+2026-12-09,PANW,471.1100,10854204.64,28.843357,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,"market scan candidate, awaiting opening range candle"
+2026-12-09,JBL,235.9000,1088576.36,13.133471,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,"market scan candidate, awaiting opening range candle"
+2026-12-09,FFIV,412.5300,1191878.79,21.463671,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,"market scan candidate, awaiting opening range candle"
+2026-12-09,IYW,217.3600,1032438.21,8.175614,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,"market scan candidate, awaiting opening range candle"
+2026-12-09,SNOW,298.2800,6740183.00,18.465829,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,"market scan candidate, awaiting opening range candle"
+2026-12-09,TSLA,364.7000,36861866.71,22.456286,,,,,,,,pending,,,,,,,,,,,,,,PASS - passed universe filters,"market scan candidate, awaiting opening range candle"
