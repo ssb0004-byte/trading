@@ -12,7 +12,7 @@ date,symbol,last_price_at_open,avg_vol_14d,atr_14d,rvol_first_candle,or_high,or_
 2026-12-16,LCID,2.7100,12594788,0.2700,,,,,,,,skipped,,,,,,,,,,,,,,"FAIL universe filter: price<5,atr14<0.50",
 2026-12-16,RIVN,11.5950,32529801,0.6633,1.0413,11.8350,11.6000,0.2350,2.0267%,green,long,watching,,,,,,,,,,,,,,PASS Phase 2,"RANGE_OVERSIZED(or_range_pct=2.03%) - halve size; OR candle: O=11.6600 H=11.8350 L=11.6000 C=11.7581, color=green, bias=long; BIAS_INVALIDATED"
 2026-12-16,REGN,1010.4500,856791,25.2897,,,,,,,,skipped,,,,,,,,,,,,,,FAIL universe filter: avgvol14<1M,
-2026-12-16,LLY,1347.2450,2994103,35.2062,0.8577,1332.2700,1320.2037,12.0663,0.8956%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"RVOL_BELOW_THRESHOLD; OR candle: O=1332.1250 H=1332.2700 L=1320.2037 C=1327.8800, color=red, bias=short"
+2026-12-16,LLY,1347.2450,2994103,35.2062,0.8577,1332.2700,1320.2037,12.0663,0.8956%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"RVOL_BELOW_THRESHOLD; OR candle: O=1332.1250 H=1332.2700 L=1320.2037 C=1327.8800, color=red, bias=short; BIAS_INVALIDATED"
 2026-12-16,VOO,632.9000,11079623,10.8891,0.7473,636.2804,634.9500,1.3304,0.2102%,red,,skipped,,,,,,,,,,,,,,DOJI - no trade,
 2026-12-16,WY,19.7000,12284642,0.5926,0.1640,19.6050,19.4600,0.1450,0.7360%,green,long,watching,,,,,,,,,,,,,,PASS Phase 2,"RVOL_BELOW_THRESHOLD; OR candle: O=19.5100 H=19.6050 L=19.4600 C=19.5800, color=green, bias=long; BIAS_INVALIDATED"
 2026-12-16,WFG,61.6500,154463,1.9718,,,,,,,,skipped,,,,,,,,,,,,,,FAIL universe filter: avgvol14<1M,
@@ -21,7 +21,7 @@ date,symbol,last_price_at_open,avg_vol_14d,atr_14d,rvol_first_candle,or_high,or_
 2026-12-16,NOK,7.4450,54878360,0.3210,,,,,,,,skipped,,,,,,,,,,,,,,FAIL universe filter: atr14<0.50,
 2026-12-16,NIO,2.5700,63538068,0.1805,,,,,,,,skipped,,,,,,,,,,,,,,"FAIL universe filter: price<5,atr14<0.50",
 2026-12-16,BB,11.1750,13549764,0.6312,1.2620,11.5800,11.2600,0.3200,2.8635%,green,long,watching,,,,,,,,,,,,,,PASS Phase 2,"RANGE_OVERSIZED(or_range_pct=2.86%) - halve size; OR candle: O=11.3700 H=11.5800 L=11.2600 C=11.5750, color=green, bias=long; BIAS_INVALIDATED"
-2026-12-16,GME,20.6400,9250431,1.2149,0.8591,21.0700,20.7050,0.3650,1.7684%,green,long,watching,,,,,,,,,,,,,,PASS Phase 2,"RANGE_OVERSIZED(or_range_pct=1.77%) - halve size; RVOL_BELOW_THRESHOLD; OR candle: O=20.7050 H=21.0700 L=20.7050 C=20.9512, color=green, bias=long"
+2026-12-16,GME,20.6400,9250431,1.2149,0.8591,21.0700,20.7050,0.3650,1.7684%,green,long,triggered_no_capital,2026-12-16T15:15:00Z,21.1200,20.7050,,21.7425,,0,0,0%,,,,,PASS Phase 2,"RANGE_OVERSIZED(or_range_pct=1.77%) - halve size; RVOL_BELOW_THRESHOLD; OR candle: O=20.7050 H=21.0700 L=20.7050 C=20.9512, color=green, bias=long; halved size (RANGE_OVERSIZED) - NO CAPITAL - signal only, not executed"
 2026-12-16,DRIV,25.6060,36604,0.7058,,,,,,,,skipped,,,,,,,,,,,,,,FAIL universe filter: avgvol14<1M,
 2026-12-16,BLNK,3.8200,170072,1.0118,,,,,,,,skipped,,,,,,,,,,,,,,"FAIL universe filter: price<5,avgvol14<1M",
 2026-12-16,FCEL,7.5250,6453727,0.9394,1.8581,8.0300,7.7500,0.2800,3.7209%,red,short,triggered_no_capital,2026-12-16T14:40:00Z,7.7300,8.0300,,7.2800,,0,0,0%,,,,,PASS Phase 2,"RANGE_OVERSIZED(or_range_pct=3.72%) - halve size; OR candle: O=7.9100 H=8.0300 L=7.7500 C=7.8650, color=red, bias=short; halved size (RANGE_OVERSIZED) - NO CAPITAL - signal only, not executed"
