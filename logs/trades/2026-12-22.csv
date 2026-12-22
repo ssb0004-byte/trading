@@ -1,47 +1,47 @@
 date,symbol,last_price_at_open,avg_vol_14d,atr_14d,rvol_first_candle,or_high,or_low,or_range,or_range_pct_of_price,first_candle_close_color,direction_bias,status,entry_time_et,entry_price,stop_price,stop_style,target_price,target_r_multiple,shares,risk_dollars,risk_pct_equity,exit_time_et,exit_price,realized_pnl,r_multiple_realized,reason_pass_fail,notes
-2026-12-22,MRK,137.9400,11931717,3.3526,,,,,,,,pending,,,,,,,,,,,,,,PASS universe filter,
-2026-12-22,TTWO,211.0000,3634972,9.7092,,,,,,,,pending,,,,,,,,,,,,,,PASS universe filter,
-2026-12-22,SLS,10.5200,10891382,1.6029,,,,,,,,pending,,,,,,,,,,,,,,PASS universe filter,
+2026-12-22,MRK,137.9400,11931717,3.3526,0.1963,138.3800,137.4200,0.9600,0.6960%,green,long,watching,,,,,,,,,,,,,,PASS Phase 2,"RVOL_BELOW_THRESHOLD; OR candle: O=137.8100 H=138.3800 L=137.4200 C=138.1200, color=green, bias=long"
+2026-12-22,TTWO,211.0000,3634972,9.7092,1.0701,211.1800,208.9600,2.2200,1.0521%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"OR candle: O=210.1300 H=211.1800 L=208.9600 C=209.0037, color=red, bias=short"
+2026-12-22,SLS,10.5200,10891382,1.6029,0.9035,10.6500,10.4800,0.1700,1.6160%,green,long,watching,,,,,,,,,,,,,,PASS Phase 2,"RANGE_OVERSIZED(or_range_pct=1.62%) - halve size; RVOL_BELOW_THRESHOLD; OR candle: O=10.5000 H=10.6500 L=10.4800 C=10.5500, color=green, bias=long"
 2026-12-22,GAIN,13.3000,151369,0.3031,,,,,,,,skipped,,,,,,,,,,,,,,"FAIL universe filter: avgvol14<1M,atr14<0.50",
-2026-12-22,MSFT,459.8400,30201507,15.1617,,,,,,,,pending,,,,,,,,,,,,,,PASS universe filter,
-2026-12-22,NVDA,133.5200,288145135,7.8039,,,,,,,,pending,,,,,,,,,,,,,,PASS universe filter,
-2026-12-22,GOOGL,287.2500,35571037,8.4966,,,,,,,,pending,,,,,,,,,,,,,,PASS universe filter,
-2026-12-22,CMPS,11.0900,2719933,0.6833,,,,,,,,pending,,,,,,,,,,,,,,PASS universe filter,
-2026-12-22,ABT,107.0200,7590964,2.8332,,,,,,,,pending,,,,,,,,,,,,,,PASS universe filter,
-2026-12-22,RBLX,77.2000,11732598,3.6326,,,,,,,,pending,,,,,,,,,,,,,,PASS universe filter,
+2026-12-22,MSFT,459.8400,30201507,15.1617,1.4288,460.6500,456.9800,3.6700,0.7981%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"OR candle: O=460.1200 H=460.6500 L=456.9800 C=457.0901, color=red, bias=short"
+2026-12-22,NVDA,133.5200,288145135,7.8039,2.1047,135.4300,133.8900,1.5400,1.1534%,green,long,watching,,,,,,,,,,,,,,PASS Phase 2,"OR candle: O=134.8900 H=135.4300 L=133.8900 C=135.0250, color=green, bias=long"
+2026-12-22,GOOGL,287.2500,35571037,8.4966,2.5043,288.4400,286.9200,1.5200,0.5292%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"OR candle: O=287.6350 H=288.4400 L=286.9200 C=287.3100, color=red, bias=short"
+2026-12-22,CMPS,11.0900,2719933,0.6833,1.7940,11.1000,10.9000,0.2000,1.8034%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"RANGE_OVERSIZED(or_range_pct=1.80%) - halve size; OR candle: O=11.0100 H=11.1000 L=10.9000 C=10.9838, color=red, bias=short"
+2026-12-22,ABT,107.0200,7590964,2.8332,0.8017,107.6200,106.8485,0.7715,0.7209%,green,long,watching,,,,,,,,,,,,,,PASS Phase 2,"RVOL_BELOW_THRESHOLD; OR candle: O=106.9100 H=107.6200 L=106.8485 C=107.3650, color=green, bias=long"
+2026-12-22,RBLX,77.2000,11732598,3.6326,0.3353,77.7900,76.9908,0.7992,1.0352%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"RVOL_BELOW_THRESHOLD; OR candle: O=77.3900 H=77.7900 L=76.9908 C=77.2300, color=red, bias=short"
 2026-12-22,LCID,3.0649,12970493,0.2779,,,,,,,,skipped,,,,,,,,,,,,,,"FAIL universe filter: price<5,atr14<0.50",
-2026-12-22,RIVN,13.6333,33611361,0.6537,,,,,,,,pending,,,,,,,,,,,,,,PASS universe filter,
+2026-12-22,RIVN,13.6333,33611361,0.6537,1.3202,13.8450,13.6200,0.2250,1.6504%,green,long,watching,,,,,,,,,,,,,,PASS Phase 2,"RANGE_OVERSIZED(or_range_pct=1.65%) - halve size; OR candle: O=13.6800 H=13.8450 L=13.6200 C=13.7400, color=green, bias=long"
 2026-12-22,REGN,1034.1900,916734,25.4258,,,,,,,,skipped,,,,,,,,,,,,,,FAIL universe filter: avgvol14<1M,
-2026-12-22,LLY,1334.5300,3156176,34.1605,,,,,,,,pending,,,,,,,,,,,,,,PASS universe filter,
-2026-12-22,VOO,668.6300,12722402,11.2209,,,,,,,,pending,,,,,,,,,,,,,,PASS universe filter,
-2026-12-22,WY,18.8300,9160255,0.5402,,,,,,,,pending,,,,,,,,,,,,,,PASS universe filter,
+2026-12-22,LLY,1334.5300,3156176,34.1605,0.9175,1346.5000,1327.3545,19.1455,1.4346%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"RVOL_BELOW_THRESHOLD; OR candle: O=1334.6000 H=1346.5000 L=1327.3545 C=1331.2900, color=red, bias=short"
+2026-12-22,VOO,668.6300,12722402,11.2209,0.6361,670.1900,668.4501,1.7399,0.2602%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"RVOL_BELOW_THRESHOLD; OR candle: O=670.1850 H=670.1900 L=668.4501 C=668.7000, color=red, bias=short"
+2026-12-22,WY,18.8300,9160255,0.5402,0.2665,18.8450,18.7450,0.1000,0.5311%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"RVOL_BELOW_THRESHOLD; OR candle: O=18.8450 H=18.8450 L=18.7450 C=18.7600, color=red, bias=short"
 2026-12-22,WFG,60.4300,159379,1.8177,,,,,,,,skipped,,,,,,,,,,,,,,FAIL universe filter: avgvol14<1M,
-2026-12-22,RKT,15.7000,63463490,0.6895,,,,,,,,pending,,,,,,,,,,,,,,PASS universe filter,
+2026-12-22,RKT,15.7000,63463490,0.6895,0.0747,15.8600,15.7400,0.1200,0.7643%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"RVOL_BELOW_THRESHOLD; OR candle: O=15.7900 H=15.8600 L=15.7400 C=15.7850, color=red, bias=short"
 2026-12-22,AMC,3.5202,25025212,0.2285,,,,,,,,skipped,,,,,,,,,,,,,,"FAIL universe filter: price<5,atr14<0.50",
 2026-12-22,NOK,8.0600,55166114,0.3156,,,,,,,,skipped,,,,,,,,,,,,,,FAIL universe filter: atr14<0.50,
 2026-12-22,NIO,2.6800,62110255,0.1665,,,,,,,,skipped,,,,,,,,,,,,,,"FAIL universe filter: price<5,atr14<0.50",
-2026-12-22,BB,12.9641,18583786,0.7555,,,,,,,,pending,,,,,,,,,,,,,,PASS universe filter,
-2026-12-22,GME,20.4100,10882069,1.1260,,,,,,,,pending,,,,,,,,,,,,,,PASS universe filter,
+2026-12-22,BB,12.9641,18583786,0.7555,1.0148,13.3000,13.0400,0.2600,2.0055%,green,long,watching,,,,,,,,,,,,,,PASS Phase 2,"RANGE_OVERSIZED(or_range_pct=2.01%) - halve size; OR candle: O=13.0900 H=13.3000 L=13.0400 C=13.2000, color=green, bias=long"
+2026-12-22,GME,20.4100,10882069,1.1260,0.5067,20.5200,20.3425,0.1775,0.8697%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"RVOL_BELOW_THRESHOLD; OR candle: O=20.4100 H=20.5200 L=20.3425 C=20.3850, color=red, bias=short"
 2026-12-22,DRIV,27.7600,37885,0.6715,,,,,,,,skipped,,,,,,,,,,,,,,FAIL universe filter: avgvol14<1M,
 2026-12-22,BLNK,6.0000,171304,0.7368,,,,,,,,skipped,,,,,,,,,,,,,,FAIL universe filter: avgvol14<1M,
-2026-12-22,FCEL,6.4900,8271142,0.9620,,,,,,,,pending,,,,,,,,,,,,,,PASS universe filter,
-2026-12-22,COHR,259.8800,7260683,21.1730,,,,,,,,pending,,,,,,,,,,,,,,"PASS universe filter (scan candidate, %change=-9.02%)",
-2026-12-22,ALAB,204.7829,4836957,18.8815,,,,,,,,pending,,,,,,,,,,,,,,"PASS universe filter (scan candidate, %change=-8.62%)",
-2026-12-22,LITE,638.4558,4025233,42.9800,,,,,,,,pending,,,,,,,,,,,,,,"PASS universe filter (scan candidate, %change=-7.31%)",
-2026-12-22,TER,227.3000,3343070,15.8306,,,,,,,,pending,,,,,,,,,,,,,,"PASS universe filter (scan candidate, %change=-6.96%)",
-2026-12-22,AMAT,296.8000,7690955,18.5719,,,,,,,,pending,,,,,,,,,,,,,,"PASS universe filter (scan candidate, %change=-6.53%)",
-2026-12-22,ARM,184.3300,6192723,12.1382,,,,,,,,pending,,,,,,,,,,,,,,"PASS universe filter (scan candidate, %change=-6.53%)",
-2026-12-22,VRT,183.1000,5641605,11.5497,,,,,,,,pending,,,,,,,,,,,,,,"PASS universe filter (scan candidate, %change=-6.19%)",
-2026-12-22,MKSI,195.7500,1184373,11.3542,,,,,,,,pending,,,,,,,,,,,,,,"PASS universe filter (scan candidate, %change=-6.08%)",
-2026-12-22,CIEN,276.2900,3842195,19.6877,,,,,,,,pending,,,,,,,,,,,,,,"PASS universe filter (scan candidate, %change=-6.01%)",
-2026-12-22,BE,198.3000,14460257,16.2594,,,,,,,,pending,,,,,,,,,,,,,,"PASS universe filter (scan candidate, %change=-5.98%)",
-2026-12-22,AMD,474.9679,26879829,32.8101,,,,,,,,pending,,,,,,,,,,,,,,"PASS universe filter (scan candidate, %change=-5.93%)",
-2026-12-22,MTSI,250.0000,1388011,16.5073,,,,,,,,pending,,,,,,,,,,,,,,"PASS universe filter (scan candidate, %change=-5.91%)",
-2026-12-22,STX,576.0000,4038328,40.7732,,,,,,,,pending,,,,,,,,,,,,,,"PASS universe filter (scan candidate, %change=-5.83%)",
-2026-12-22,WDC,345.8000,6376331,23.6700,,,,,,,,pending,,,,,,,,,,,,,,"PASS universe filter (scan candidate, %change=-5.79%)",
-2026-12-22,MU,754.4658,42082453,61.3054,,,,,,,,pending,,,,,,,,,,,,,,"PASS universe filter (scan candidate, %change=-5.67%)",
-2026-12-22,DELL,335.9507,8010120,24.1946,,,,,,,,pending,,,,,,,,,,,,,,"PASS universe filter (scan candidate, %change=-5.55%)",
-2026-12-22,CLS,229.9500,2664494,15.6397,,,,,,,,pending,,,,,,,,,,,,,,"PASS universe filter (scan candidate, %change=-5.52%)",
-2026-12-22,SMH,441.7289,9834816,21.4600,,,,,,,,pending,,,,,,,,,,,,,,"PASS universe filter (scan candidate, %change=-5.19%)",
-2026-12-22,ASML,1337.0000,1816313,52.8157,,,,,,,,pending,,,,,,,,,,,,,,"PASS universe filter (scan candidate, %change=-5.08%)",
-2026-12-22,TSM,340.7000,14014767,14.2887,,,,,,,,pending,,,,,,,,,,,,,,"PASS universe filter (scan candidate, %change=-4.84%)",
+2026-12-22,FCEL,6.4900,8271142,0.9620,2.0071,6.5800,6.3700,0.2100,3.2357%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"RANGE_OVERSIZED(or_range_pct=3.24%) - halve size; OR candle: O=6.5300 H=6.5800 L=6.3700 C=6.4249, color=red, bias=short"
+2026-12-22,COHR,259.8800,7260683,21.1730,4.0415,257.1400,247.1000,10.0400,3.8633%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"RANGE_OVERSIZED(or_range_pct=3.86%) - halve size; OR candle: O=256.3800 H=257.1400 L=247.1000 C=248.3200, color=red, bias=short"
+2026-12-22,ALAB,204.7829,4836957,18.8815,3.1114,209.6200,201.5501,8.0699,3.9407%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"RANGE_OVERSIZED(or_range_pct=3.94%) - halve size; OR candle: O=209.0500 H=209.6200 L=201.5501 C=204.7800, color=red, bias=short"
+2026-12-22,LITE,638.4558,4025233,42.9800,1.9856,646.6600,628.2600,18.4000,2.8820%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"RANGE_OVERSIZED(or_range_pct=2.88%) - halve size; OR candle: O=646.6600 H=646.6600 L=628.2600 C=633.0400, color=red, bias=short"
+2026-12-22,TER,227.3000,3343070,15.8306,2.3181,230.0000,224.2100,5.7900,2.5473%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"RANGE_OVERSIZED(or_range_pct=2.55%) - halve size; OR candle: O=228.8200 H=230.0000 L=224.2100 C=225.3200, color=red, bias=short"
+2026-12-22,AMAT,296.8000,7690955,18.5719,3.2265,298.7500,292.8700,5.8800,1.9811%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"RANGE_OVERSIZED(or_range_pct=1.98%) - halve size; OR candle: O=297.2100 H=298.7500 L=292.8700 C=294.3900, color=red, bias=short"
+2026-12-22,ARM,184.3300,6192723,12.1382,2.2578,186.4400,182.1100,4.3300,2.3490%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"RANGE_OVERSIZED(or_range_pct=2.35%) - halve size; OR candle: O=185.9600 H=186.4400 L=182.1100 C=182.8200, color=red, bias=short"
+2026-12-22,VRT,183.1000,5641605,11.5497,1.2944,185.7100,183.3000,2.4100,1.3162%,green,long,watching,,,,,,,,,,,,,,PASS Phase 2,"OR candle: O=184.3600 H=185.7100 L=183.3000 C=185.7100, color=green, bias=long"
+2026-12-22,MKSI,195.7500,1184373,11.3542,1.0504,196.5600,192.5000,4.0600,2.0741%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"RANGE_OVERSIZED(or_range_pct=2.07%) - halve size; OR candle: O=195.6000 H=196.5600 L=192.5000 C=193.6900, color=red, bias=short"
+2026-12-22,CIEN,276.2900,3842195,19.6877,0.6572,281.8419,276.0000,5.8419,2.1144%,green,long,watching,,,,,,,,,,,,,,PASS Phase 2,"RANGE_OVERSIZED(or_range_pct=2.11%) - halve size; RVOL_BELOW_THRESHOLD; OR candle: O=276.5000 H=281.8419 L=276.0000 C=280.6400, color=green, bias=long"
+2026-12-22,BE,198.3000,14460257,16.2594,1.0234,201.6200,197.4400,4.1800,2.1079%,green,long,watching,,,,,,,,,,,,,,PASS Phase 2,"RANGE_OVERSIZED(or_range_pct=2.11%) - halve size; OR candle: O=201.0200 H=201.6200 L=197.4400 C=201.0700, color=green, bias=long"
+2026-12-22,AMD,474.9679,26879829,32.8101,2.7960,479.7500,467.3253,12.4247,2.6159%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"RANGE_OVERSIZED(or_range_pct=2.62%) - halve size; OR candle: O=479.2900 H=479.7500 L=467.3253 C=467.7700, color=red, bias=short"
+2026-12-22,MTSI,250.0000,1388011,16.5073,1.0883,251.1000,244.3875,6.7125,2.6850%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"RANGE_OVERSIZED(or_range_pct=2.69%) - halve size; OR candle: O=249.2800 H=251.1000 L=244.3875 C=245.6700, color=red, bias=short"
+2026-12-22,STX,576.0000,4038328,40.7732,1.5832,584.0000,576.1300,7.8700,1.3663%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"OR candle: O=579.9900 H=584.0000 L=576.1300 C=578.1000, color=red, bias=short"
+2026-12-22,WDC,345.8000,6376331,23.6700,1.9381,353.3800,347.3000,6.0800,1.7582%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"RANGE_OVERSIZED(or_range_pct=1.76%) - halve size; OR candle: O=352.2800 H=353.3800 L=347.3000 C=348.9100, color=red, bias=short"
+2026-12-22,MU,754.4658,42082453,61.3054,1.9188,760.1016,747.8500,12.2516,1.6239%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"RANGE_OVERSIZED(or_range_pct=1.62%) - halve size; OR candle: O=758.4700 H=760.1016 L=747.8500 C=755.5000, color=red, bias=short"
+2026-12-22,DELL,335.9507,8010120,24.1946,1.0346,343.0200,336.0000,7.0200,2.0896%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"RANGE_OVERSIZED(or_range_pct=2.09%) - halve size; OR candle: O=343.0200 H=343.0200 L=336.0000 C=338.0181, color=red, bias=short"
+2026-12-22,CLS,229.9500,2664494,15.6397,1.9131,231.5800,228.7550,2.8250,1.2285%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"OR candle: O=231.0900 H=231.5800 L=228.7550 C=229.7700, color=red, bias=short"
+2026-12-22,SMH,441.7289,9834816,21.4600,1.5615,445.0000,440.2601,4.7399,1.0730%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"OR candle: O=444.5200 H=445.0000 L=440.2601 C=442.0400, color=red, bias=short"
+2026-12-22,ASML,1337.0000,1816313,52.8157,3.0654,1346.8300,1333.2900,13.5400,1.0127%,red,short,watching,,,,,,,,,,,,,,PASS Phase 2,"OR candle: O=1345.3400 H=1346.8300 L=1333.2900 C=1336.4300, color=red, bias=short"
+2026-12-22,TSM,340.7000,14014767,14.2887,0.8847,343.7600,341.7500,2.0100,0.5900%,green,long,watching,,,,,,,,,,,,,,PASS Phase 2,"RVOL_BELOW_THRESHOLD; OR candle: O=342.7000 H=343.7600 L=341.7500 C=343.4300, color=green, bias=long"
