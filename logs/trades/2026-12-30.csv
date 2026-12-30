@@ -1,0 +1,47 @@
+date,symbol,last_price_at_open,avg_vol_14d,atr_14d,rvol_first_candle,or_high,or_low,or_range,or_range_pct_of_price,first_candle_close_color,direction_bias,status,entry_time_et,entry_price,stop_price,stop_style,target_price,target_r_multiple,shares,risk_dollars,risk_pct_equity,exit_time_et,exit_price,realized_pnl,r_multiple_realized,reason_pass_fail,notes
+2026-12-30,MRK,138.0800,10189663,2.5582,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,TTWO,208.8200,3052924,8.2117,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,SLS,9.4200,9593077,1.1805,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,GAIN,13.8400,152382,0.2869,,,,,,,,skipped,,,,,,,,,,,,,,FAIL - universe filter,avgvol 152382<1000000; atr 0.29<0.5
+2026-12-30,MSFT,461.8400,25494573,12.1542,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,NVDA,140.1100,247327130,6.4812,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,GOOGL,285.5500,31334746,8.0045,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,CMPS,11.2000,3047497,0.6775,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,ABT,106.9800,6695522,2.0706,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,RBLX,78.9800,11423947,3.4224,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,LCID,2.8200,12441022,0.2699,,,,,,,,skipped,,,,,,,,,,,,,,FAIL - universe filter,price 2.82<5.0; atr 0.27<0.5
+2026-12-30,RIVN,12.8000,34672332,0.7100,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,REGN,1048.0500,708415,21.6400,,,,,,,,skipped,,,,,,,,,,,,,,FAIL - universe filter,avgvol 708415<1000000
+2026-12-30,LLY,1350.3900,2620346,25.7654,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,VOO,676.8700,12229587,10.2928,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,WY,19.3200,8460510,0.4748,,,,,,,,skipped,,,,,,,,,,,,,,FAIL - universe filter,atr 0.47<0.5
+2026-12-30,WFG,60.5500,138912,1.5699,,,,,,,,skipped,,,,,,,,,,,,,,FAIL - universe filter,avgvol 138912<1000000
+2026-12-30,RKT,15.2200,33753040,0.5850,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,AMC,3.8000,26010581,0.2529,,,,,,,,skipped,,,,,,,,,,,,,,FAIL - universe filter,price 3.80<5.0; atr 0.25<0.5
+2026-12-30,NOK,8.2400,44088870,0.2591,,,,,,,,skipped,,,,,,,,,,,,,,FAIL - universe filter,atr 0.26<0.5
+2026-12-30,NIO,2.5300,54195510,0.1533,,,,,,,,skipped,,,,,,,,,,,,,,FAIL - universe filter,price 2.53<5.0; atr 0.15<0.5
+2026-12-30,BB,12.9500,18948872,0.6839,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,GME,21.1100,11030519,1.1859,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,DRIV,27.3000,38967,0.5857,,,,,,,,skipped,,,,,,,,,,,,,,FAIL - universe filter,avgvol 38967<1000000
+2026-12-30,BLNK,5.9600,231186,0.8918,,,,,,,,skipped,,,,,,,,,,,,,,FAIL - universe filter,avgvol 231186<1000000
+2026-12-30,FCEL,6.0900,7691272,0.6266,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,OKTA,242.5000,2789707,10.9896,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,BURL,219.7900,1125656,7.8136,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,ZS,293.7100,1585747,12.0627,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,CRWD,263.1300,8970940,11.0888,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,PANW,507.7100,6664808,19.8994,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,NET,397.5400,6106752,21.7013,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,FTNT,208.0100,5798610,8.2014,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,FTAI,196.9100,1318123,9.0010,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,LSCC,180.6700,5139917,10.6704,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,TSM,342.5900,11847191,12.0163,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,FFIV,456.9700,1217462,18.9639,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,CHKP,189.7100,1191290,5.5456,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,DDOG,195.0400,5100852,9.8121,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,ADSK,220.1800,1811202,6.9127,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,MTSI,230.5300,1232065,15.3102,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,HLT,358.2100,3306936,6.1657,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,NTRA,308.3600,1335684,12.8464,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,RMD,239.6200,1043846,5.2539,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,HUM,445.4900,1288543,14.7222,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
+2026-12-30,NTAP,201.5900,1659467,7.3944,,,,,,,,pending,,,,,,,,,,,,,,PASS - universe filters,
